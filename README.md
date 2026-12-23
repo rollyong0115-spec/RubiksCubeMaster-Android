@@ -23,7 +23,7 @@ A fully animated 3D cube that applies every move, advanced camera color calibrat
 ## Build
 
 1. Open this repository in a recent Android Studio version with JDK 17 or newer.
-2. Allow Gradle sync and install Android SDK Platform 37 and Build Tools 36.0.0 if Android Studio requests them.
+2. Allow Gradle sync and install Android SDK Platform 36 and Build Tools 36.0.0 if Android Studio requests them.
 3. Build the debug variant from Android Studio, or run:
    - Linux/macOS: `sh gradlew assembleDebug`
    - Windows: `gradlew.bat assembleDebug`
