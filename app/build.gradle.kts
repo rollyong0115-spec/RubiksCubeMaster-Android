@@ -11,7 +11,7 @@ val generatedMin2phaseDir = layout.buildDirectory.dir("generated/min2phase/java"
 
 android {
     namespace = "com.rollyong.rubiksmaster"
-    compileSdk = 37
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.rollyong.rubiksmaster"
